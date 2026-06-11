@@ -125,7 +125,7 @@ export default function Home() {
           "X-Title": "Bedtime Story Maker",
         },
         body: JSON.stringify({
-          model: "anthropic/claude-haiku-4-5",
+          model: "openai/gpt-oss-120b:free",
           messages: [{ role: "user", content: buildPrompt(name, age, theme as ThemeId, plot) }],
           max_tokens: 700,
           temperature: 0.88,
